@@ -1009,5 +1009,20 @@
     "airline": "Delta Air Lines",
     "mode": "flight",
     "type": "arrival"
+  },
+  {
+    "location": "Toronto",
+    "coordinates": [-79.6248, 43.6777],
+    "date": "Oct 24, 2026",
+    "airline": "Air Canada",
+    "type": "departure"
+  },
+  {
+    "location": "New York",
+    "coordinates": [-73.8740, 40.7769],
+    "date": "Oct 24, 2026",
+    "airline": "Air Canada",
+    "mode": "flight",
+    "type": "arrival"
   }
 ]
