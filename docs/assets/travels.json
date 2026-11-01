@@ -994,5 +994,20 @@
     "airline": "Amtrak",
     "mode": "train",
     "type": "arrival"
+  },
+  {
+    "location": "Milwaukee",
+    "coordinates": [-87.8966, 42.9475],
+    "date": "Oct 14, 2026",
+    "airline": "Delta Air Lines",
+    "type": "departure"
+  },
+  {
+    "location": "Toronto",
+    "coordinates": [-79.6248, 43.6777],
+    "date": "Oct 14, 2026",
+    "airline": "Delta Air Lines",
+    "mode": "flight",
+    "type": "arrival"
   }
 ]
