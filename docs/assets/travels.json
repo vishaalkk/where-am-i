@@ -1024,5 +1024,20 @@
     "airline": "Air Canada",
     "mode": "flight",
     "type": "arrival"
+  },
+  {
+    "location": "New York",
+    "coordinates": [-73.7781, 40.6413],
+    "date": "Dec 11, 2026",
+    "airline": "Etihad Airways",
+    "type": "departure"
+  },
+  {
+    "location": "Karachi",
+    "coordinates": [67.1608, 24.9065],
+    "date": "Dec 11, 2026",
+    "airline": "Etihad Airways",
+    "mode": "flight",
+    "type": "arrival"
   }
 ]
